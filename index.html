@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>芳香疗愈体质调研表</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>芳香疗愈体质调研表</h1>
+            <p>请根据您最近一年的身体状况，如实填写以下问题，我们将为您提供个性化的精油调理方案。</p>
+        </header>
+
+        <form id="survey-form">
+            <section class="personal-info">
+                <h2>个人基本信息</h2>
+                <div class="form-group">
+                    <label for="name">姓名：</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="gender">性别：</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">请选择</option>
+                        <option value="male">男</option>
+                        <option value="female">女</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="age">年龄：</label>
+                    <input type="number" id="age" name="age" min="1" max="120" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">联系电话：</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="date">填表日期：</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+            </section>
+
+            <section class="constitution-survey">
+                <h2>中医体质辨识问卷</h2>
+                <p class="instruction">请根据您最近一年的实际情况，选择最符合您的选项。</p>
+                <p class="instruction">选项说明：1=没有/从不；2=很少/轻微；3=有时/一般；4=经常/明显；5=总是/严重</p>
+
+                <!-- 平和质 -->
+                <div class="question-group">
+                    <h3>第一部分</h3>
+                    <div class="question">
+                        <p>1. 您的体形匀称健壮吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="1"> 1</label>
+                            <label><input type="radio" name="q1" value="2"> 2</label>
+                            <label><input type="radio" name="q1" value="3"> 3</label>
+                            <label><input type="radio" name="q1" value="4"> 4</label>
+                            <label><input type="radio" name="q1" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>2. 您的面色、肤色润泽吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="1"> 1</label>
+                            <label><input type="radio" name="q2" value="2"> 2</label>
+                            <label><input type="radio" name="q2" value="3"> 3</label>
+                            <label><input type="radio" name="q2" value="4"> 4</label>
+                            <label><input type="radio" name="q2" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>3. 您精力充沛，不易疲劳吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="1"> 1</label>
+                            <label><input type="radio" name="q3" value="2"> 2</label>
+                            <label><input type="radio" name="q3" value="3"> 3</label>
+                            <label><input type="radio" name="q3" value="4"> 4</label>
+                            <label><input type="radio" name="q3" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>4. 您对寒热环境的适应能力强吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q4" value="1"> 1</label>
+                            <label><input type="radio" name="q4" value="2"> 2</label>
+                            <label><input type="radio" name="q4" value="3"> 3</label>
+                            <label><input type="radio" name="q4" value="4"> 4</label>
+                            <label><input type="radio" name="q4" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>5. 您的性格随和开朗吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q5" value="1"> 1</label>
+                            <label><input type="radio" name="q5" value="2"> 2</label>
+                            <label><input type="radio" name="q5" value="3"> 3</label>
+                            <label><input type="radio" name="q5" value="4"> 4</label>
+                            <label><input type="radio" name="q5" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 气虚质 -->
+                <div class="question-group">
+                    <h3>第二部分</h3>
+                    <div class="question">
+                        <p>6. 您容易感到疲乏无力吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q6" value="1"> 1</label>
+                            <label><input type="radio" name="q6" value="2"> 2</label>
+                            <label><input type="radio" name="q6" value="3"> 3</label>
+                            <label><input type="radio" name="q6" value="4"> 4</label>
+                            <label><input type="radio" name="q6" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>7. 您说话声音低弱，气短懒言吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q7" value="1"> 1</label>
+                            <label><input type="radio" name="q7" value="2"> 2</label>
+                            <label><input type="radio" name="q7" value="3"> 3</label>
+                            <label><input type="radio" name="q7" value="4"> 4</label>
+                            <label><input type="radio" name="q7" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>8. 您容易出汗（非运动状态下）吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q8" value="1"> 1</label>
+                            <label><input type="radio" name="q8" value="2"> 2</label>
+                            <label><input type="radio" name="q8" value="3"> 3</label>
+                            <label><input type="radio" name="q8" value="4"> 4</label>
+                            <label><input type="radio" name="q8" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>9. 您的肌肉松软不实吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q9" value="1"> 1</label>
+                            <label><input type="radio" name="q9" value="2"> 2</label>
+                            <label><input type="radio" name="q9" value="3"> 3</label>
+                            <label><input type="radio" name="q9" value="4"> 4</label>
+                            <label><input type="radio" name="q9" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>10. 您容易感冒，且病后康复缓慢吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q10" value="1"> 1</label>
+                            <label><input type="radio" name="q10" value="2"> 2</label>
+                            <label><input type="radio" name="q10" value="3"> 3</label>
+                            <label><input type="radio" name="q10" value="4"> 4</label>
+                            <label><input type="radio" name="q10" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 阳虚质 -->
+                <div class="question-group">
+                    <h3>第三部分</h3>
+                    <div class="question">
+                        <p>11. 您怕冷，手脚发凉吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q11" value="1"> 1</label>
+                            <label><input type="radio" name="q11" value="2"> 2</label>
+                            <label><input type="radio" name="q11" value="3"> 3</label>
+                            <label><input type="radio" name="q11" value="4"> 4</label>
+                            <label><input type="radio" name="q11" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>12. 您喜欢热饮食吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q12" value="1"> 1</label>
+                            <label><input type="radio" name="q12" value="2"> 2</label>
+                            <label><input type="radio" name="q12" value="3"> 3</label>
+                            <label><input type="radio" name="q12" value="4"> 4</label>
+                            <label><input type="radio" name="q12" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>13. 您耐夏不耐冬吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q13" value="1"> 1</label>
+                            <label><input type="radio" name="q13" value="2"> 2</label>
+                            <label><input type="radio" name="q13" value="3"> 3</label>
+                            <label><input type="radio" name="q13" value="4"> 4</label>
+                            <label><input type="radio" name="q13" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>14. 您的性格沉静内向吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q14" value="1"> 1</label>
+                            <label><input type="radio" name="q14" value="2"> 2</label>
+                            <label><input type="radio" name="q14" value="3"> 3</label>
+                            <label><input type="radio" name="q14" value="4"> 4</label>
+                            <label><input type="radio" name="q14" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>15. 您容易出现大便稀溏、小便清长的情况吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q15" value="1"> 1</label>
+                            <label><input type="radio" name="q15" value="2"> 2</label>
+                            <label><input type="radio" name="q15" value="3"> 3</label>
+                            <label><input type="radio" name="q15" value="4"> 4</label>
+                            <label><input type="radio" name="q15" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 阴虚质 -->
+                <div class="question-group">
+                    <h3>第四部分</h3>
+                    <div class="question">
+                        <p>16. 您的体形偏瘦吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q16" value="1"> 1</label>
+                            <label><input type="radio" name="q16" value="2"> 2</label>
+                            <label><input type="radio" name="q16" value="3"> 3</label>
+                            <label><input type="radio" name="q16" value="4"> 4</label>
+                            <label><input type="radio" name="q16" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>17. 您感到手足心发热、面颊潮红吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q17" value="1"> 1</label>
+                            <label><input type="radio" name="q17" value="2"> 2</label>
+                            <label><input type="radio" name="q17" value="3"> 3</label>
+                            <label><input type="radio" name="q17" value="4"> 4</label>
+                            <label><input type="radio" name="q17" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>18. 您感到口干舌燥、咽干吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q18" value="1"> 1</label>
+                            <label><input type="radio" name="q18" value="2"> 2</label>
+                            <label><input type="radio" name="q18" value="3"> 3</label>
+                            <label><input type="radio" name="q18" value="4"> 4</label>
+                            <label><input type="radio" name="q18" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>19. 您的性格急躁、外向好动吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q19" value="1"> 1</label>
+                            <label><input type="radio" name="q19" value="2"> 2</label>
+                            <label><input type="radio" name="q19" value="3"> 3</label>
+                            <label><input type="radio" name="q19" value="4"> 4</label>
+                            <label><input type="radio" name="q19" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>20. 您容易大便干结吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q20" value="1"> 1</label>
+                            <label><input type="radio" name="q20" value="2"> 2</label>
+                            <label><input type="radio" name="q20" value="3"> 3</label>
+                            <label><input type="radio" name="q20" value="4"> 4</label>
+                            <label><input type="radio" name="q20" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 痰湿质 -->
+                <div class="question-group">
+                    <h3>第五部分</h3>
+                    <div class="question">
+                        <p>21. 您的体形肥胖，腹部肥满松软吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q21" value="1"> 1</label>
+                            <label><input type="radio" name="q21" value="2"> 2</label>
+                            <label><input type="radio" name="q21" value="3"> 3</label>
+                            <label><input type="radio" name="q21" value="4"> 4</label>
+                            <label><input type="radio" name="q21" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>22. 您的面部皮肤油脂较多吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q22" value="1"> 1</label>
+                            <label><input type="radio" name="q22" value="2"> 2</label>
+                            <label><input type="radio" name="q22" value="3"> 3</label>
+                            <label><input type="radio" name="q22" value="4"> 4</label>
+                            <label><input type="radio" name="q22" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>23. 您感到胸闷、痰多吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q23" value="1"> 1</label>
+                            <label><input type="radio" name="q23" value="2"> 2</label>
+                            <label><input type="radio" name="q23" value="3"> 3</label>
+                            <label><input type="radio" name="q23" value="4"> 4</label>
+                            <label><input type="radio" name="q23" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>24. 您感到口黏腻或甜吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q24" value="1"> 1</label>
+                            <label><input type="radio" name="q24" value="2"> 2</label>
+                            <label><input type="radio" name="q24" value="3"> 3</label>
+                            <label><input type="radio" name="q24" value="4"> 4</label>
+                            <label><input type="radio" name="q24" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>25. 您对梅雨季节及湿重环境适应能力差吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q25" value="1"> 1</label>
+                            <label><input type="radio" name="q25" value="2"> 2</label>
+                            <label><input type="radio" name="q25" value="3"> 3</label>
+                            <label><input type="radio" name="q25" value="4"> 4</label>
+                            <label><input type="radio" name="q25" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 湿热质 -->
+                <div class="question-group">
+                    <h3>第六部分</h3>
+                    <div class="question">
+                        <p>26. 您的面垢油光，易生痤疮吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q26" value="1"> 1</label>
+                            <label><input type="radio" name="q26" value="2"> 2</label>
+                            <label><input type="radio" name="q26" value="3"> 3</label>
+                            <label><input type="radio" name="q26" value="4"> 4</label>
+                            <label><input type="radio" name="q26" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>27. 您感到口苦口干吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q27" value="1"> 1</label>
+                            <label><input type="radio" name="q27" value="2"> 2</label>
+                            <label><input type="radio" name="q27" value="3"> 3</label>
+                            <label><input type="radio" name="q27" value="4"> 4</label>
+                            <label><input type="radio" name="q27" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>28. 您感到身重困倦吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q28" value="1"> 1</label>
+                            <label><input type="radio" name="q28" value="2"> 2</label>
+                            <label><input type="radio" name="q28" value="3"> 3</label>
+                            <label><input type="radio" name="q28" value="4"> 4</label>
+                            <label><input type="radio" name="q28" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>29. 您的大便黏滞不畅或燥结吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q29" value="1"> 1</label>
+                            <label><input type="radio" name="q29" value="2"> 2</label>
+                            <label><input type="radio" name="q29" value="3"> 3</label>
+                            <label><input type="radio" name="q29" value="4"> 4</label>
+                            <label><input type="radio" name="q29" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>30. 您的小便短黄吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q30" value="1"> 1</label>
+                            <label><input type="radio" name="q30" value="2"> 2</label>
+                            <label><input type="radio" name="q30" value="3"> 3</label>
+                            <label><input type="radio" name="q30" value="4"> 4</label>
+                            <label><input type="radio" name="q30" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 血瘀质 -->
+                <div class="question-group">
+                    <h3>第七部分</h3>
+                    <div class="question">
+                        <p>31. 您的肤色晦黯，容易出现瘀斑吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q31" value="1"> 1</label>
+                            <label><input type="radio" name="q31" value="2"> 2</label>
+                            <label><input type="radio" name="q31" value="3"> 3</label>
+                            <label><input type="radio" name="q31" value="4"> 4</label>
+                            <label><input type="radio" name="q31" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>32. 您的口唇颜色偏暗吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q32" value="1"> 1</label>
+                            <label><input type="radio" name="q32" value="2"> 2</label>
+                            <label><input type="radio" name="q32" value="3"> 3</label>
+                            <label><input type="radio" name="q32" value="4"> 4</label>
+                            <label><input type="radio" name="q32" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>33. 您容易健忘吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q33" value="1"> 1</label>
+                            <label><input type="radio" name="q33" value="2"> 2</label>
+                            <label><input type="radio" name="q33" value="3"> 3</label>
+                            <label><input type="radio" name="q33" value="4"> 4</label>
+                            <label><input type="radio" name="q33" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>34. 您的性格内郁或急躁吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q34" value="1"> 1</label>
+                            <label><input type="radio" name="q34" value="2"> 2</label>
+                            <label><input type="radio" name="q34" value="3"> 3</label>
+                            <label><input type="radio" name="q34" value="4"> 4</label>
+                            <label><input type="radio" name="q34" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>35. 您不耐受风邪、寒邪吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q35" value="1"> 1</label>
+                            <label><input type="radio" name="q35" value="2"> 2</label>
+                            <label><input type="radio" name="q35" value="3"> 3</label>
+                            <label><input type="radio" name="q35" value="4"> 4</label>
+                            <label><input type="radio" name="q35" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 气郁质 -->
+                <div class="question-group">
+                    <h3>第八部分</h3>
+                    <div class="question">
+                        <p>36. 您的体形偏瘦吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q36" value="1"> 1</label>
+                            <label><input type="radio" name="q36" value="2"> 2</label>
+                            <label><input type="radio" name="q36" value="3"> 3</label>
+                            <label><input type="radio" name="q36" value="4"> 4</label>
+                            <label><input type="radio" name="q36" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>37. 您的神情抑郁，情感脆弱吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q37" value="1"> 1</label>
+                            <label><input type="radio" name="q37" value="2"> 2</label>
+                            <label><input type="radio" name="q37" value="3"> 3</label>
+                            <label><input type="radio" name="q37" value="4"> 4</label>
+                            <label><input type="radio" name="q37" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>38. 您感到烦闷不乐吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q38" value="1"> 1</label>
+                            <label><input type="radio" name="q38" value="2"> 2</label>
+                            <label><input type="radio" name="q38" value="3"> 3</label>
+                            <label><input type="radio" name="q38" value="4"> 4</label>
+                            <label><input type="radio" name="q38" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>39. 您容易感到胸闷或乳房胀痛吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q39" value="1"> 1</label>
+                            <label><input type="radio" name="q39" value="2"> 2</label>
+                            <label><input type="radio" name="q39" value="3"> 3</label>
+                            <label><input type="radio" name="q39" value="4"> 4</label>
+                            <label><input type="radio" name="q39" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>40. 您喜欢叹气吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q40" value="1"> 1</label>
+                            <label><input type="radio" name="q40" value="2"> 2</label>
+                            <label><input type="radio" name="q40" value="3"> 3</label>
+                            <label><input type="radio" name="q40" value="4"> 4</label>
+                            <label><input type="radio" name="q40" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 特禀质 -->
+                <div class="question-group">
+                    <h3>第九部分</h3>
+                    <div class="question">
+                        <p>41. 您容易过敏（如过敏性鼻炎、哮喘、皮肤过敏等）吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q41" value="1"> 1</label>
+                            <label><input type="radio" name="q41" value="2"> 2</label>
+                            <label><input type="radio" name="q41" value="3"> 3</label>
+                            <label><input type="radio" name="q41" value="4"> 4</label>
+                            <label><input type="radio" name="q41" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>42. 您常见哮喘、风团、咽痒、鼻塞、喷嚏等症状吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q42" value="1"> 1</label>
+                            <label><input type="radio" name="q42" value="2"> 2</label>
+                            <label><input type="radio" name="q42" value="3"> 3</label>
+                            <label><input type="radio" name="q42" value="4"> 4</label>
+                            <label><input type="radio" name="q42" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>43. 您对某些食物或药物过敏吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q43" value="1"> 1</label>
+                            <label><input type="radio" name="q43" value="2"> 2</label>
+                            <label><input type="radio" name="q43" value="3"> 3</label>
+                            <label><input type="radio" name="q43" value="4"> 4</label>
+                            <label><input type="radio" name="q43" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>44. 您的家族中有人有过敏体质吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q44" value="1"> 1</label>
+                            <label><input type="radio" name="q44" value="2"> 2</label>
+                            <label><input type="radio" name="q44" value="3"> 3</label>
+                            <label><input type="radio" name="q44" value="4"> 4</label>
+                            <label><input type="radio" name="q44" value="5"> 5</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>45. 您对过敏季节适应能力差吗？</p>
+                        <div class="options">
+                            <label><input type="radio" name="q45" value="1"> 1</label>
+                            <label><input type="radio" name="q45" value="2"> 2</label>
+                            <label><input type="radio" name="q45" value="3"> 3</label>
+                            <label><input type="radio" name="q45" value="4"> 4</label>
+                            <label><input type="radio" name="q45" value="5"> 5</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="form-actions">
+                <button type="submit" id="submit-btn">提交</button>
+                <button type="reset" id="reset-btn">重置</button>
+            </div>
+        </form>
+
+        <div id="result" class="result-container" style="display: none;">
+            <h2>体质辨识结果</h2>
+            <div id="constitution-result"></div>
+            <div id="treatment-plan"></div>
+            <div class="result-actions">
+                <button id="print-btn">打印结果</button>
+                <button id="save-btn">保存结果</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
